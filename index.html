@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>WawaNode — Cloud VPS &amp; Compute, Reimagined</title>
-<meta name="description" content="WawaNode is a developer-friendly cloud VPS platform: dedicated &amp; NAT IPv4, free IPv6, snapshots, rescue mode, live resize, and a fast bilingual control panel. Pay by card, USDT, or Alipay. Operated by WawaCloud Inc. (Canada)." />
+<title>WawaNode — 回国线路 · 流媒体解锁 · AI 优化 · 家宽住宅 IP</title>
+<meta name="description" content="WawaNode 提供优质三网回国优化专线、全球流媒体与 AI 服务解锁、纯净家宽住宅 IP。海外回国低延迟，出海解锁 Netflix、ChatGPT。香港节点，支持支付宝 / USDT / 信用卡。" />
 <link rel="canonical" href="https://wawanode.github.io/vps/" />
 <link rel="icon" href="./assets/goose.svg" type="image/svg+xml" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="WawaNode — Cloud VPS &amp; Compute, Reimagined" />
-<meta property="og:description" content="High-performance cloud servers with a control panel people actually enjoy using. Card, USDT &amp; Alipay accepted." />
+<meta property="og:title" content="WawaNode — 优质回国线路 · 流媒体与 AI 解锁 · 家宽住宅 IP" />
+<meta property="og:description" content="三网回国优化专线，原生 IP 解锁全球流媒体与 AI 服务，更有纯净家宽住宅 IP。海外回国、出海解锁，一站搞定。" />
 <meta property="og:url" content="https://wawanode.github.io/vps/" />
 <meta property="og:image" content="./assets/goose.svg" />
 <meta name="twitter:card" content="summary" />
@@ -23,8 +23,8 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
-    margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
-    color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;
+    margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;
   }
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
@@ -34,7 +34,6 @@
   .btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
   .btn-ghost:hover{border-color:#c7d2fe;color:var(--brand)}
 
-  /* nav */
   header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
   nav{display:flex;align-items:center;justify-content:space-between;height:66px}
   .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
@@ -44,71 +43,66 @@
   .nav-links .btn{padding:.5rem 1rem}
   @media(max-width:720px){.nav-links a:not(.btn){display:none}}
 
-  /* hero */
   .hero{position:relative;overflow:hidden}
   .hero::before{content:"";position:absolute;inset:0;background:
     radial-gradient(700px 320px at 80% -10%,rgba(99,102,241,.16),transparent 60%),
     radial-gradient(600px 300px at 0% 10%,rgba(37,99,235,.10),transparent 60%);pointer-events:none}
   .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 0 60px}
   @media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center;padding:48px 0 36px}}
-  .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:#eef2ff;padding:.35rem .75rem;border-radius:999px;margin-bottom:1rem}
-  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.03em;margin:.2rem 0 1rem}
+  .eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.04em;color:var(--brand);background:#eef2ff;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem}
+  h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.18;letter-spacing:-.02em;margin:.2rem 0 1rem}
   h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lede{font-size:1.18rem;color:var(--muted);max-width:34ch}
+  .lede{font-size:1.16rem;color:var(--muted);max-width:30em}
   @media(max-width:860px){.lede{margin-left:auto;margin-right:auto}}
   .cta-row{display:flex;gap:.8rem;margin-top:1.8rem;flex-wrap:wrap}
   @media(max-width:860px){.cta-row{justify-content:center}}
   .hero-art{display:flex;justify-content:center}
   .hero-art svg{width:min(320px,80vw);height:auto;filter:drop-shadow(0 24px 40px rgba(79,70,229,.28))}
 
-  /* trust strip */
   .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
-  .trust .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.8rem;justify-content:center;align-items:center;padding:16px 22px;color:var(--muted);font-size:.92rem;font-weight:500}
+  .trust .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;justify-content:center;align-items:center;padding:16px 22px;color:var(--muted);font-size:.92rem;font-weight:500}
   .trust b{color:var(--ink)}
 
-  /* sections */
   section.pad{padding:72px 0}
-  .head{text-align:center;max-width:60ch;margin:0 auto 44px}
-  .head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;margin:0 0 .6rem}
-  .head p{color:var(--muted);font-size:1.08rem;margin:0}
+  .head{text-align:center;max-width:46em;margin:0 auto 44px}
+  .head h2{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.01em;margin:0 0 .6rem}
+  .head p{color:var(--muted);font-size:1.06rem;margin:0}
 
   .grid{display:grid;gap:18px}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:640px){.pillars{grid-template-columns:1fr}}
   .features{grid-template-columns:repeat(3,1fr)}
   @media(max-width:860px){.features{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){.features{grid-template-columns:1fr}}
   .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .14s ease,box-shadow .14s ease,border-color .14s ease}
   .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#dbe3f4}
-  .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#eef2ff;color:var(--brand);margin-bottom:14px}
-  .ico svg{width:24px;height:24px}
-  .card h3{margin:0 0 .35rem;font-size:1.12rem}
-  .card p{margin:0;color:var(--muted);font-size:.96rem}
+  .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#eef2ff;color:var(--brand);margin-bottom:14px}
+  .ico svg{width:25px;height:25px}
+  .card h3{margin:0 0 .4rem;font-size:1.16rem}
+  .card p{margin:0;color:var(--muted);font-size:.97rem}
 
-  /* plans */
   .plans{grid-template-columns:repeat(4,1fr)}
   @media(max-width:860px){.plans{grid-template-columns:1fr 1fr}}
   @media(max-width:480px){.plans{grid-template-columns:1fr}}
   .plan{position:relative;text-align:center;padding-top:30px}
-  .plan .name{font-weight:800;font-size:1.15rem}
-  .plan .name small{display:block;font-weight:600;color:var(--brand);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-top:.2rem}
+  .plan .name{font-weight:800;font-size:1.18rem}
+  .plan .name small{display:block;font-weight:600;color:var(--brand);font-size:.8rem;letter-spacing:.04em;margin-top:.25rem}
   .plan ul{list-style:none;margin:1rem 0 1.2rem;padding:0;color:var(--muted);font-size:.95rem}
-  .plan ul li{padding:.3rem 0;border-bottom:1px dashed var(--line)}
+  .plan ul li{padding:.32rem 0;border-bottom:1px dashed var(--line)}
   .plan ul li:last-child{border-bottom:0}
   .plan ul b{color:var(--ink)}
   .featured{border-color:#c7d2fe;box-shadow:var(--shadow)}
-  .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:.28rem .7rem;border-radius:999px}
+  .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-size:.74rem;font-weight:700;padding:.28rem .8rem;border-radius:999px}
 
-  /* pay */
   .pay{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px}
-  .chip{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.6rem 1.1rem;font-weight:600;font-size:.95rem;color:var(--ink)}
+  .chip{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.6rem 1.15rem;font-weight:600;font-size:.95rem;color:var(--ink)}
   .chip .dot{width:9px;height:9px;border-radius:50%}
 
-  /* cta band */
   .band{margin:24px auto 0;border-radius:24px;background:var(--grad);color:#fff;text-align:center;padding:54px 24px;box-shadow:var(--shadow)}
-  .band h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 .5rem;letter-spacing:-.02em}
-  .band p{opacity:.92;margin:0 0 1.5rem;font-size:1.1rem}
+  .band h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:0 0 .5rem}
+  .band p{opacity:.92;margin:0 0 1.5rem;font-size:1.08rem}
   .band .btn-primary{background:#fff;color:var(--brand)}
 
-  /* footer */
   footer{border-top:1px solid var(--line);margin-top:72px;color:var(--muted);font-size:.92rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;padding:28px 22px}
   footer .brand{font-size:1rem}
@@ -119,15 +113,15 @@
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="#top" aria-label="WawaNode home">
+      <a class="brand" href="#top" aria-label="WawaNode 首页">
         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="nb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="200" height="200" rx="48" fill="url(#nb)"/><path d="M46 124 l -20 -9 q 15 13 20 23 Z" fill="#fff"/><ellipse cx="100" cy="132" rx="54" ry="42" fill="#fff"/><path d="M104 112 C 96 78, 128 58, 146 66" stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="150" cy="64" r="20" fill="#fff"/><circle cx="156" cy="60" r="3.6" fill="#1f2937"/><path d="M168 58 L 192 65 L 168 72 Q 162 65 168 58 Z" fill="#f59e0b"/></svg>
         WawaNode
       </a>
       <div class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#plans">Plans</a>
-        <a href="#pay">Payments</a>
-        <a class="btn btn-primary" href="https://wawanode.com">Get started</a>
+        <a href="#services">核心服务</a>
+        <a href="#plans">套餐</a>
+        <a href="#pay">支付方式</a>
+        <a class="btn btn-primary" href="https://wawanode.com">立即开通</a>
       </div>
     </nav>
   </div>
@@ -137,125 +131,143 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Cloud VPS · Hong Kong &amp; expanding</span>
-      <h1>Your cloud, <span class="grad">reimagined.</span></h1>
-      <p class="lede">High-performance Linux servers with a control panel you actually enjoy using. Deploy in minutes — pay by card, USDT, or Alipay.</p>
+      <span class="eyebrow">回国专线 · 流媒体解锁 · AI 优化 · 家宽住宅 IP</span>
+      <h1>好线路，<span class="grad">连接你的两个世界</span></h1>
+      <p class="lede">三网回国优化专线，原生 IP 解锁全球流媒体与 AI 服务，更有纯净家宽住宅 IP。海外回国、出海解锁，一个节点全部搞定。</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://wawanode.com">Launch a server →</a>
-        <a class="btn btn-ghost" href="#features">See features</a>
+        <a class="btn btn-primary" href="https://wawanode.com">立即开通 →</a>
+        <a class="btn btn-ghost" href="#services">了解服务</a>
       </div>
     </div>
     <div class="hero-art">
-      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="WawaNode goose"><defs><linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs><rect width="200" height="200" rx="48" fill="url(#hb)"/><path d="M0 158 q 50 -14 100 0 t 100 0 V200 H0 Z" fill="url(#hw)" opacity="0.55"/><path d="M46 124 l -20 -9 q 15 13 20 23 Z" fill="#fff"/><ellipse cx="100" cy="132" rx="54" ry="42" fill="#fff"/><path d="M70 128 q 34 -22 66 2 q -30 26 -66 -2 Z" fill="#eef2ff"/><path d="M104 112 C 96 78, 128 58, 146 66" stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="150" cy="64" r="20" fill="#fff"/><circle cx="156" cy="60" r="3.6" fill="#1f2937"/><path d="M168 58 L 192 65 L 168 72 Q 162 65 168 58 Z" fill="#f59e0b"/><path d="M170 65 L 188 65" stroke="#b45309" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="WawaNode 大白鹅"><defs><linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs><rect width="200" height="200" rx="48" fill="url(#hb)"/><path d="M0 158 q 50 -14 100 0 t 100 0 V200 H0 Z" fill="url(#hw)" opacity="0.55"/><path d="M46 124 l -20 -9 q 15 13 20 23 Z" fill="#fff"/><ellipse cx="100" cy="132" rx="54" ry="42" fill="#fff"/><path d="M70 128 q 34 -22 66 2 q -30 26 -66 -2 Z" fill="#eef2ff"/><path d="M104 112 C 96 78, 128 58, 146 66" stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="150" cy="64" r="20" fill="#fff"/><circle cx="156" cy="60" r="3.6" fill="#1f2937"/><path d="M168 58 L 192 65 L 168 72 Q 162 65 168 58 Z" fill="#f59e0b"/><path d="M170 65 L 188 65" stroke="#b45309" stroke-width="2" stroke-linecap="round"/></svg>
     </div>
   </div>
 </section>
 
 <div class="trust">
   <div class="wrap">
-    <span>Operated by <b>WawaCloud Inc.</b> 🇨🇦</span>
+    <span>由 <b>WawaCloud Inc.</b> 运营 🇨🇦</span>
     <span>·</span>
-    <span><b>Hong Kong</b> low-latency region</span>
+    <span><b>三网</b>回国优化</span>
     <span>·</span>
-    <span>No ICP filing required</span>
+    <span>原生 IP 解锁 <b>Netflix / ChatGPT</b></span>
     <span>·</span>
-    <span>Card · USDT · Alipay</span>
+    <span><b>香港</b>低延迟节点</span>
+    <span>·</span>
+    <span>支付宝 · USDT · 信用卡</span>
   </div>
 </div>
 
-<section class="pad" id="features">
+<section class="pad" id="services">
   <div class="wrap">
     <div class="head">
-      <h2>Everything you need to run real workloads</h2>
-      <p>Root access, flexible networking, and self-service recovery — without the enterprise price tag.</p>
+      <h2>一个节点，满足回国与出海的全部需求</h2>
+      <p>优质线路 + 原生解锁 + 家宽住宅 IP，专为海外华人与跨境用户打造。</p>
+    </div>
+    <div class="grid pillars">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M7 5h6a3.5 3.5 0 0 1 0 7H8a3.5 3.5 0 0 0 0 7h6"/></svg></div>
+        <h3>优质回国线路</h3>
+        <p>电信 CN2 GIA、联通、移动三网优化，低延迟、低丢包。看国内视频、玩国服游戏、远程办公，如同身在国内。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div>
+        <h3>全球流媒体解锁</h3>
+        <p>原生 IP 解锁 Netflix、Disney+、HBO、YouTube、TikTok 等，港 / 台 / 美 / 日多区任选，追剧无地域限制。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.7 4.5L18 9l-4.3 1.5L12 15l-1.7-4.5L6 9l4.3-1.5z"/><path d="M18.5 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></svg></div>
+        <h3>AI 服务优化</h3>
+        <p>稳定直连 ChatGPT、Claude、Gemini、Midjourney，原生 IP 低风控、不掉线，AI 重度用户的首选线路。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9.5 20v-6h5v6"/></svg></div>
+        <h3>家宽住宅 IP</h3>
+        <p>纯净家庭宽带 IP，风控识别为真实家庭用户，解锁能力更强。流媒体、AI、跨境电商、社媒养号皆适用。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="features" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <h2>不只是线路好</h2>
+      <p>自研控制面板 + 完整 root 权限，部署、运维、扩容都简单。</p>
     </div>
     <div class="grid features">
       <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
-        <h3>Full root &amp; SSH</h3>
-        <p>Real VMs with complete control. Deploy Debian, Ubuntu, and more in one click.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-        <h3>Flexible networking</h3>
-        <p>Dedicated IPv4, free IPv6, or budget NAT instances with your own port forwarding.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a2 2 0 0 1 2-2h2M16 3h2a2 2 0 0 1 2 2v2M20 17v2a2 2 0 0 1-2 2h-2M8 21H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3>Snapshots &amp; backups</h3>
-        <p>Take a point-in-time snapshot before risky changes and roll back in seconds.</p>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></div>
+        <h3>秒级部署 · 全 root</h3>
+        <p>一键部署 Debian、Ubuntu 等系统，完整 root 权限，几分钟即可上线。</p>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <h3>Rescue mode</h3>
-        <p>Boot into a recovery environment and fix an unbootable disk yourself — no ticket.</p>
+        <h3>快照 · 救援 · 在线扩容</h3>
+        <p>随时快照回滚，救援模式自助修复，运行中无缝升级 CPU / 内存 / 硬盘。</p>
       </div>
       <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></div>
-        <h3>Live resize</h3>
-        <p>Scale CPU, RAM, and disk on a running VM as your workload grows — no rebuild.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M6 14h.01M10 14h4"/></svg></div>
-        <h3>Pay your way</h3>
-        <p>Credit/debit card, USDT (TRC-20), and Alipay. Top up and deploy in minutes.</p>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>自研控制面板</h3>
+        <p>中英文双语、⌘K 全局搜索，开机、重装、快照、流量一目了然，手机也能管理。</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="pad" id="plans" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section class="pad" id="plans">
   <div class="wrap">
     <div class="head">
-      <h2>Plans for every nest</h2>
-      <p>Specs and live pricing are on wawanode.com — these tiers are a starting point.</p>
+      <h2>灵活套餐，按需选择</h2>
+      <p>具体配置、线路与实时价格以 wawanode.com 为准，以下仅为示意。</p>
     </div>
     <div class="grid plans">
       <div class="card plan">
-        <div class="name">Nest<small>NAT</small></div>
-        <ul><li><b>1</b> vCPU</li><li><b>1 GB</b> RAM</li><li><b>20 GB</b> NVMe</li><li>Shared IPv4 + ports</li></ul>
-        <a class="btn btn-ghost" href="https://wawanode.com">Choose</a>
+        <div class="name">轻享<small>入门 NAT</small></div>
+        <ul><li><b>1</b> 核 vCPU</li><li><b>1 GB</b> 内存</li><li><b>20 GB</b> NVMe</li><li>三网回国优化</li></ul>
+        <a class="btn btn-ghost" href="https://wawanode.com">选择</a>
       </div>
       <div class="card plan featured">
-        <span class="tag">Popular</span>
-        <div class="name">Pond<small>Standard</small></div>
-        <ul><li><b>1</b> vCPU</li><li><b>2 GB</b> RAM</li><li><b>40 GB</b> NVMe</li><li>Dedicated IPv4</li></ul>
-        <a class="btn btn-primary" href="https://wawanode.com">Choose</a>
+        <span class="tag">热门</span>
+        <div class="name">畅享<small>标准</small></div>
+        <ul><li><b>1</b> 核 vCPU</li><li><b>2 GB</b> 内存</li><li><b>40 GB</b> NVMe</li><li>独立 IP · 流媒体解锁</li></ul>
+        <a class="btn btn-primary" href="https://wawanode.com">选择</a>
       </div>
       <div class="card plan">
-        <div class="name">Lake<small>Performance</small></div>
-        <ul><li><b>2</b> vCPU</li><li><b>4 GB</b> RAM</li><li><b>80 GB</b> NVMe</li><li>Dedicated IPv4 + IPv6</li></ul>
-        <a class="btn btn-ghost" href="https://wawanode.com">Choose</a>
+        <div class="name">旗舰<small>高性能</small></div>
+        <ul><li><b>2</b> 核 vCPU</li><li><b>4 GB</b> 内存</li><li><b>80 GB</b> NVMe</li><li>AI + 流媒体解锁</li></ul>
+        <a class="btn btn-ghost" href="https://wawanode.com">选择</a>
       </div>
       <div class="card plan">
-        <div class="name">Migration<small>Heavy</small></div>
-        <ul><li><b>4</b> vCPU</li><li><b>8 GB</b> RAM</li><li><b>160 GB</b> NVMe</li><li>Dedicated IPv4 + IPv6</li></ul>
-        <a class="btn btn-ghost" href="https://wawanode.com">Choose</a>
+        <div class="name">家宽专线<small>住宅 IP</small></div>
+        <ul><li><b>2</b> 核 vCPU</li><li><b>4 GB</b> 内存</li><li><b>家宽</b>住宅 IP</li><li>全球全解锁</li></ul>
+        <a class="btn btn-ghost" href="https://wawanode.com">选择</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="pad" id="pay">
+<section class="pad" id="pay" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="head">
-      <h2>Pay the way you want</h2>
-      <p>Crypto-friendly by design — no card required to get started.</p>
+      <h2>多种支付方式</h2>
+      <p>支持主流支付，开通即享，无需绑定信用卡也能开始。</p>
     </div>
     <div class="pay">
-      <span class="chip"><span class="dot" style="background:#2563eb"></span>Visa / Mastercard</span>
+      <span class="chip"><span class="dot" style="background:#1677ff"></span>支付宝</span>
       <span class="chip"><span class="dot" style="background:#26a17b"></span>USDT · TRC-20</span>
-      <span class="chip"><span class="dot" style="background:#1677ff"></span>Alipay</span>
-      <span class="chip"><span class="dot" style="background:#f59e0b"></span>Prepaid balance</span>
+      <span class="chip"><span class="dot" style="background:#2563eb"></span>信用卡 / 借记卡</span>
+      <span class="chip"><span class="dot" style="background:#f59e0b"></span>余额钱包</span>
     </div>
   </div>
 </section>
 
 <section class="wrap">
   <div class="band">
-    <h2>Ready to deploy?</h2>
-    <p>Spin up your first WawaNode server in minutes.</p>
-    <a class="btn btn-primary" href="https://wawanode.com">Get started at wawanode.com →</a>
+    <h2>准备好了吗？</h2>
+    <p>几分钟，开通你的专属优化节点。</p>
+    <a class="btn btn-primary" href="https://wawanode.com">前往 wawanode.com 立即开通 →</a>
   </div>
 </section>
 </main>
@@ -263,7 +275,7 @@
 <footer>
   <div class="wrap">
     <span class="brand">🪿 WawaNode</span>
-    <span>Operated by WawaCloud Inc. · Ontario, Canada · Built for people who like root access.</span>
+    <span>由 WawaCloud Inc. 运营 · 香港及更多节点持续上线 · 回国 / 解锁 / AI / 家宽</span>
     <span><a href="https://wawanode.com">wawanode.com</a></span>
   </div>
 </footer>

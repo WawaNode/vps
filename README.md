@@ -2,114 +2,94 @@
 
 <img src="./assets/goose.svg" alt="WawaNode" width="120" height="120" />
 
-# WawaNode — Cloud VPS & Compute, Reimagined
+# WawaNode — 优质回国线路 · 流媒体解锁 · AI 优化 · 家宽住宅 IP
 
-**High-performance cloud servers with a control panel people actually enjoy using.**
+**海外回国低延迟，出海解锁全球流媒体与 AI，一个节点全部搞定。**
 
-[![Website](https://img.shields.io/badge/Website-wawanode.com-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://wawanode.com)
-[![Live page](https://img.shields.io/badge/Live-wawanode.github.io%2Fvps-16a34a?style=flat-square&logo=github&logoColor=white)](https://wawanode.github.io/vps/)
-[![Made in Canada](https://img.shields.io/badge/Operated%20by-WawaCloud%20Inc.%20%F0%9F%87%A8%F0%9F%87%A6-ef4444?style=flat-square)](https://wawanode.com)
+[![官网](https://img.shields.io/badge/官网-wawanode.com-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://wawanode.com)
+[![在线体验](https://img.shields.io/badge/在线-wawanode.github.io%2Fvps-16a34a?style=flat-square&logo=github&logoColor=white)](https://wawanode.github.io/vps/)
+[![运营公司](https://img.shields.io/badge/运营-WawaCloud%20Inc.%20%F0%9F%87%A8%F0%9F%87%A6-ef4444?style=flat-square)](https://wawanode.com)
 
-[**Get started →**](https://wawanode.com) &nbsp;·&nbsp; [Browse plans](https://wawanode.com) &nbsp;·&nbsp; [Control panel tour](#-a-control-panel-you-actually-want-to-use)
+[**立即开通 →**](https://wawanode.com) &nbsp;·&nbsp; [查看套餐](https://wawanode.com) &nbsp;·&nbsp; [核心服务](#-核心服务)
 
 </div>
 
 ---
 
-## What is WawaNode?
+## WawaNode 是什么？
 
-**WawaNode** is a cloud VPS and compute platform built for developers, small teams, and self-hosters who want **real control without the enterprise tax**. Spin up a Linux server in minutes, manage it from a fast modern dashboard, and pay however you like — card, USDT, or Alipay.
+**WawaNode** 是面向海外华人与跨境用户的云服务商，专注于**优质网络线路**：三网回国优化专线、全球流媒体与 AI 服务解锁、以及纯净家宽住宅 IP。
 
-It's the operating brand of **WawaCloud Inc.**, a federally incorporated Canadian company — so there's an actual legal entity standing behind your infrastructure, not an anonymous reseller.
+无论你想**低延迟回国**看视频、玩国服游戏、远程办公，还是**出海解锁** Netflix、Disney+、ChatGPT，WawaNode 一个节点就能满足。由加拿大联邦注册公司 **WawaCloud Inc.** 运营，真实主体、长期可靠。
 
-> Most "cheap VPS" providers make you choose: low price *or* a usable panel *or* responsive support. WawaNode is built on the bet that you shouldn't have to pick.
+> 别人让你在「线路好」「能解锁」「价格合适」里三选一。WawaNode 想让你不必妥协。
 
-## Who it's for
+## 适合谁
 
-- **Developers** who want SSH and root, not a babysat shared host.
-- **Small businesses & agencies** running apps, sites, and client workloads.
-- **Self-hosters** standing up game servers, VPNs, Pterodactyl, dev boxes, and side projects.
-- **Anyone in Asia-Pacific** who wants low latency without mainland ICP paperwork.
+- **海外华人** — 回国看视频、玩国服游戏、远程办公，延迟低到像在国内。
+- **追剧党** — 原生 IP 解锁全球流媒体，港 / 台 / 美 / 日多区随心切换。
+- **AI 重度用户** — 稳定直连 ChatGPT、Claude、Gemini、Midjourney，少风控、不掉线。
+- **跨境电商 / 社媒运营** — 家宽住宅 IP，风控视为真实家庭用户，养号更稳。
 
-## Why WawaNode
+## 🌟 核心服务
 
-| | WawaNode |
-|---|---|
-| 🎛️ **Control panel** | Purpose-built, fast, bilingual (EN / 中文). Not a bolted-on WHMCS theme. |
-| 🌐 **Flexible networking** | Dedicated IPv4, free IPv6, or budget **NAT instances** with your own port forwarding. |
-| 📸 **Snapshots & backups** | Point-in-time snapshots and restores — roll back a bad upgrade in seconds. |
-| 🛟 **Rescue mode** | Boot into a rescue environment to fix an unbootable disk yourself, no ticket required. |
-| ⚡ **Live upgrades** | Resize CPU / RAM / disk on a running VM without rebuilding it. |
-| 💳 **Pay your way** | Credit/debit card, **USDT (TRC-20)**, and **Alipay**. Crypto-friendly by design. |
-| 🎁 **Referrals & coupons** | A real referral program with per-product commissions, plus coupon support. |
-| 🔒 **Account security** | Two-factor auth, session controls, and optional real-name verification. |
+### 🛣️ 优质回国线路
+电信 **CN2 GIA**、联通、移动**三网回国优化**，低延迟、低丢包。海外访问国内网站、视频、游戏、远程桌面，体验如同身在国内。
 
-## ✨ Features
+### 🎬 全球流媒体解锁
+原生 IP **解锁 Netflix、Disney+、HBO Max、YouTube Premium、TikTok** 等主流平台，港 / 台 / 美 / 日多区任选，追剧、看番不再受地域限制。
 
-### Compute
-- One-click deploy of popular Linux distributions (Debian, Ubuntu, and more).
-- Full root / SSH access on every instance.
-- **Live resize** — scale a running VM up as your workload grows.
-- In-browser **SSH console** with copy/paste, so you're never locked out.
+### 🤖 AI 服务优化
+针对 **ChatGPT、Claude、Gemini、Midjourney** 等 AI 服务做线路与 IP 优化，原生 IP 低风控、稳定不掉线，是 AI 重度用户的首选线路。
 
-### Networking
-- **Dedicated IPv4** for production workloads.
-- **Free IPv6** on supported nodes.
-- **NAT instances** — a shared-IPv4 tier with a self-service **port-forward manager**, ideal for budget projects and labs.
-- Per-instance **traffic metering** with automatic monthly resets.
+### 🏠 家宽住宅 IP
+提供**纯净家庭宽带（家宽）住宅 IP**，被各平台风控识别为真实家庭用户，解锁能力更强。适合流媒体、AI、跨境电商与社媒养号等高要求场景。
 
-### Reliability & recovery
-- **Snapshots** you can take before risky changes and restore on demand.
-- **Rescue mode** to repair a broken boot or filesystem yourself.
-- Transparent bandwidth usage, visible in real time on your dashboard.
+## ⚙️ 不只是线路好
 
-### Billing & growth
-- Transparent, prepaid balance — top up and deploy.
-- **USDT-TRC20 pay-by-address** with exact-amount matching, **Stripe** card checkout, and **Alipay**.
-- **Referral commissions** (global rate + per-product overrides) to grow with the community.
+- **秒级部署 · 全 root** — 一键部署 Debian、Ubuntu 等系统，完整 root 权限，几分钟上线。
+- **快照与备份** — 重要操作前先快照，出问题秒级回滚。
+- **救援模式** — 系统起不来？进救援环境自助修复，无需开工单。
+- **在线扩容** — 运行中无缝升级 CPU / 内存 / 硬盘，无需重建。
+- **流量计费透明** — 实时查看用量，按月自动重置。
+- **自研控制面板** — 中英文双语、⌘K 全局搜索，开机 / 重装 / 快照 / 流量一目了然，手机也能管理。
 
-## 🌏 Regions
+## 🌏 节点
 
-WawaNode's flagship region is **Hong Kong** — a fast, China-friendly route for Asia-Pacific traffic with no ICP filing required. More regions are coming online; check [wawanode.com](https://wawanode.com) for the current list and live availability.
+旗舰节点位于**香港**，回国延迟低、线路优质，是连接内地与全球的理想中转。更多地区节点持续上线，实时可用情况请见 [wawanode.com](https://wawanode.com)。
 
-## 💸 Plans
+## 💸 套餐
 
-> **Note:** the table below is a starting template. Live specs, current pricing, and in-stock regions are always on **[wawanode.com](https://wawanode.com)** — that's the source of truth.
+> **说明：** 下表为示意配置。**具体配置、线路类型与实时价格以 [wawanode.com](https://wawanode.com) 为准。**
 
-| Plan | vCPU | RAM | NVMe | Traffic | Best for |
-|---|---|---|---|---|---|
-| **Nest** (NAT) | 1 | 1 GB | 20 GB | Fair-use | Bots, labs, side projects |
-| **Pond** | 1 | 2 GB | 40 GB | Generous | Small sites & apps |
-| **Lake** | 2 | 4 GB | 80 GB | Generous | Busy apps, dev teams |
-| **Migration** | 4 | 8 GB | 160 GB | Generous | Databases & heavy workloads |
+| 套餐 | vCPU | 内存 | NVMe | 网络 / 解锁 |
+|---|---|---|---|---|
+| **轻享**（入门 NAT） | 1 核 | 1 GB | 20 GB | 三网回国优化 |
+| **畅享**（标准·热门） | 1 核 | 2 GB | 40 GB | 独立 IP · 流媒体解锁 |
+| **旗舰**（高性能） | 2 核 | 4 GB | 80 GB | AI + 流媒体解锁 |
+| **家宽专线**（住宅 IP） | 2 核 | 4 GB | — | 家宽住宅 IP · 全球全解锁 |
 
-Need something bigger or custom? [Open a ticket](https://wawanode.com) — we'll size it for you.
+需要更大配置或定制线路？[提交工单](https://wawanode.com)，我们帮你按需规划。
 
-## 🎛️ A control panel you actually want to use
+## 💳 支付方式
 
-WawaNode's dashboard is built in-house, not skinned from billing software:
+支持 **支付宝**、**USDT（TRC-20）**、**信用卡 / 借记卡**，以及账户**余额钱包**。无需绑定信用卡也能开始。
 
-- ⌘K **global search** across services, tickets, and docs.
-- Power, reinstall, snapshot, rescue, and resize — all a click away.
-- Real-time traffic and resource graphs.
-- Full **English / 中文** localization.
-- Works on your phone — manage incidents from anywhere.
+## 🇨🇦 关于我们
 
-## 🇨🇦 The company behind it
+WawaNode 是 **WawaCloud Inc.** 旗下品牌——一家在加拿大联邦（CBCA）注册、总部位于安大略省的公司。真实主体、合规运营，详情见 [wawanode.com](https://wawanode.com)。
 
-WawaNode is operated by **WawaCloud Inc.**, incorporated federally in Canada (CBCA) and based in Ontario. Governing law is Ontario, Canada. A real entity, real accountability — details and legal docs are on [wawanode.com](https://wawanode.com).
+## 🚀 立即开通
 
-## 🚀 Get started
-
-1. **[Create your account →](https://wawanode.com)**
-2. Top up your balance (card, USDT, or Alipay).
-3. Pick a region, OS, and plan.
-4. Deploy — your server is ready in minutes.
+1. **[注册账号 →](https://wawanode.com)**
+2. 充值（支付宝 / USDT / 信用卡）。
+3. 选择节点、系统与套餐。
+4. 几分钟后，你的专属优化节点即可使用。
 
 <div align="center">
 
-### [👉 Launch your first server at wawanode.com](https://wawanode.com)
+### [👉 前往 wawanode.com 立即开通](https://wawanode.com)
 
-<sub>WawaNode is the operating brand of WawaCloud Inc. · Hong Kong & expanding · Built for people who like root access.</sub>
+<sub>WawaNode · 由 WawaCloud Inc. 运营 · 香港及更多节点 · 回国 / 解锁 / AI / 家宽</sub>
 
 </div>
