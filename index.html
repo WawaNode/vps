@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WawaNode — Cloud VPS &amp; Compute, Reimagined</title>
+<meta name="description" content="WawaNode is a developer-friendly cloud VPS platform: dedicated &amp; NAT IPv4, free IPv6, snapshots, rescue mode, live resize, and a fast bilingual control panel. Pay by card, USDT, or Alipay. Operated by WawaCloud Inc. (Canada)." />
+<link rel="canonical" href="https://wawanode.github.io/vps/" />
+<link rel="icon" href="./assets/goose.svg" type="image/svg+xml" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="WawaNode — Cloud VPS &amp; Compute, Reimagined" />
+<meta property="og:description" content="High-performance cloud servers with a control panel people actually enjoy using. Card, USDT &amp; Alipay accepted." />
+<meta property="og:url" content="https://wawanode.github.io/vps/" />
+<meta property="og:image" content="./assets/goose.svg" />
+<meta name="twitter:card" content="summary" />
+<style>
+  :root{
+    --ink:#0f172a; --muted:#64748b; --brand:#4f46e5; --brand2:#2563eb;
+    --accent:#f59e0b; --bg:#ffffff; --soft:#f8fafc; --line:#e8edf5;
+    --grad:linear-gradient(135deg,#60a5fa 0%,#4f46e5 100%);
+    --shadow:0 10px 30px -12px rgba(30,41,59,.25);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;border-radius:12px;padding:.78rem 1.25rem;transition:transform .12s ease,box-shadow .12s ease;white-space:nowrap}
+  .btn-primary{background:var(--grad);color:#fff;box-shadow:var(--shadow)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink)}
+  .btn-ghost:hover{border-color:#c7d2fe;color:var(--brand)}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
+  .brand svg{width:34px;height:34px;border-radius:9px;box-shadow:var(--shadow)}
+  .nav-links{display:flex;align-items:center;gap:1.6rem;font-size:.95rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links .btn{padding:.5rem 1rem}
+  @media(max-width:720px){.nav-links a:not(.btn){display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(700px 320px at 80% -10%,rgba(99,102,241,.16),transparent 60%),
+    radial-gradient(600px 300px at 0% 10%,rgba(37,99,235,.10),transparent 60%);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 0 60px}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center;padding:48px 0 36px}}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:#eef2ff;padding:.35rem .75rem;border-radius:999px;margin-bottom:1rem}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.03em;margin:.2rem 0 1rem}
+  h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{font-size:1.18rem;color:var(--muted);max-width:34ch}
+  @media(max-width:860px){.lede{margin-left:auto;margin-right:auto}}
+  .cta-row{display:flex;gap:.8rem;margin-top:1.8rem;flex-wrap:wrap}
+  @media(max-width:860px){.cta-row{justify-content:center}}
+  .hero-art{display:flex;justify-content:center}
+  .hero-art svg{width:min(320px,80vw);height:auto;filter:drop-shadow(0 24px 40px rgba(79,70,229,.28))}
+
+  /* trust strip */
+  .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+  .trust .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.8rem;justify-content:center;align-items:center;padding:16px 22px;color:var(--muted);font-size:.92rem;font-weight:500}
+  .trust b{color:var(--ink)}
+
+  /* sections */
+  section.pad{padding:72px 0}
+  .head{text-align:center;max-width:60ch;margin:0 auto 44px}
+  .head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);letter-spacing:-.02em;margin:0 0 .6rem}
+  .head p{color:var(--muted);font-size:1.08rem;margin:0}
+
+  .grid{display:grid;gap:18px}
+  .features{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:860px){.features{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.features{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .14s ease,box-shadow .14s ease,border-color .14s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#dbe3f4}
+  .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#eef2ff;color:var(--brand);margin-bottom:14px}
+  .ico svg{width:24px;height:24px}
+  .card h3{margin:0 0 .35rem;font-size:1.12rem}
+  .card p{margin:0;color:var(--muted);font-size:.96rem}
+
+  /* plans */
+  .plans{grid-template-columns:repeat(4,1fr)}
+  @media(max-width:860px){.plans{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){.plans{grid-template-columns:1fr}}
+  .plan{position:relative;text-align:center;padding-top:30px}
+  .plan .name{font-weight:800;font-size:1.15rem}
+  .plan .name small{display:block;font-weight:600;color:var(--brand);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-top:.2rem}
+  .plan ul{list-style:none;margin:1rem 0 1.2rem;padding:0;color:var(--muted);font-size:.95rem}
+  .plan ul li{padding:.3rem 0;border-bottom:1px dashed var(--line)}
+  .plan ul li:last-child{border-bottom:0}
+  .plan ul b{color:var(--ink)}
+  .featured{border-color:#c7d2fe;box-shadow:var(--shadow)}
+  .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--grad);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:.28rem .7rem;border-radius:999px}
+
+  /* pay */
+  .pay{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px}
+  .chip{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.6rem 1.1rem;font-weight:600;font-size:.95rem;color:var(--ink)}
+  .chip .dot{width:9px;height:9px;border-radius:50%}
+
+  /* cta band */
+  .band{margin:24px auto 0;border-radius:24px;background:var(--grad);color:#fff;text-align:center;padding:54px 24px;box-shadow:var(--shadow)}
+  .band h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 .5rem;letter-spacing:-.02em}
+  .band p{opacity:.92;margin:0 0 1.5rem;font-size:1.1rem}
+  .band .btn-primary{background:#fff;color:var(--brand)}
+
+  /* footer */
+  footer{border-top:1px solid var(--line);margin-top:72px;color:var(--muted);font-size:.92rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;padding:28px 22px}
+  footer .brand{font-size:1rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top" aria-label="WawaNode home">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="nb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs><rect width="200" height="200" rx="48" fill="url(#nb)"/><path d="M46 124 l -20 -9 q 15 13 20 23 Z" fill="#fff"/><ellipse cx="100" cy="132" rx="54" ry="42" fill="#fff"/><path d="M104 112 C 96 78, 128 58, 146 66" stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="150" cy="64" r="20" fill="#fff"/><circle cx="156" cy="60" r="3.6" fill="#1f2937"/><path d="M168 58 L 192 65 L 168 72 Q 162 65 168 58 Z" fill="#f59e0b"/></svg>
+        WawaNode
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#plans">Plans</a>
+        <a href="#pay">Payments</a>
+        <a class="btn btn-primary" href="https://wawanode.com">Get started</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Cloud VPS · Hong Kong &amp; expanding</span>
+      <h1>Your cloud, <span class="grad">reimagined.</span></h1>
+      <p class="lede">High-performance Linux servers with a control panel you actually enjoy using. Deploy in minutes — pay by card, USDT, or Alipay.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wawanode.com">Launch a server →</a>
+        <a class="btn btn-ghost" href="#features">See features</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="WawaNode goose"><defs><linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs><rect width="200" height="200" rx="48" fill="url(#hb)"/><path d="M0 158 q 50 -14 100 0 t 100 0 V200 H0 Z" fill="url(#hw)" opacity="0.55"/><path d="M46 124 l -20 -9 q 15 13 20 23 Z" fill="#fff"/><ellipse cx="100" cy="132" rx="54" ry="42" fill="#fff"/><path d="M70 128 q 34 -22 66 2 q -30 26 -66 -2 Z" fill="#eef2ff"/><path d="M104 112 C 96 78, 128 58, 146 66" stroke="#fff" stroke-width="26" fill="none" stroke-linecap="round"/><circle cx="150" cy="64" r="20" fill="#fff"/><circle cx="156" cy="60" r="3.6" fill="#1f2937"/><path d="M168 58 L 192 65 L 168 72 Q 162 65 168 58 Z" fill="#f59e0b"/><path d="M170 65 L 188 65" stroke="#b45309" stroke-width="2" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <span>Operated by <b>WawaCloud Inc.</b> 🇨🇦</span>
+    <span>·</span>
+    <span><b>Hong Kong</b> low-latency region</span>
+    <span>·</span>
+    <span>No ICP filing required</span>
+    <span>·</span>
+    <span>Card · USDT · Alipay</span>
+  </div>
+</div>
+
+<section class="pad" id="features">
+  <div class="wrap">
+    <div class="head">
+      <h2>Everything you need to run real workloads</h2>
+      <p>Root access, flexible networking, and self-service recovery — without the enterprise price tag.</p>
+    </div>
+    <div class="grid features">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3>Full root &amp; SSH</h3>
+        <p>Real VMs with complete control. Deploy Debian, Ubuntu, and more in one click.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <h3>Flexible networking</h3>
+        <p>Dedicated IPv4, free IPv6, or budget NAT instances with your own port forwarding.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a2 2 0 0 1 2-2h2M16 3h2a2 2 0 0 1 2 2v2M20 17v2a2 2 0 0 1-2 2h-2M8 21H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Snapshots &amp; backups</h3>
+        <p>Take a point-in-time snapshot before risky changes and roll back in seconds.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Rescue mode</h3>
+        <p>Boot into a recovery environment and fix an unbootable disk yourself — no ticket.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></div>
+        <h3>Live resize</h3>
+        <p>Scale CPU, RAM, and disk on a running VM as your workload grows — no rebuild.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M2 9h20M6 14h.01M10 14h4"/></svg></div>
+        <h3>Pay your way</h3>
+        <p>Credit/debit card, USDT (TRC-20), and Alipay. Top up and deploy in minutes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="plans" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <h2>Plans for every nest</h2>
+      <p>Specs and live pricing are on wawanode.com — these tiers are a starting point.</p>
+    </div>
+    <div class="grid plans">
+      <div class="card plan">
+        <div class="name">Nest<small>NAT</small></div>
+        <ul><li><b>1</b> vCPU</li><li><b>1 GB</b> RAM</li><li><b>20 GB</b> NVMe</li><li>Shared IPv4 + ports</li></ul>
+        <a class="btn btn-ghost" href="https://wawanode.com">Choose</a>
+      </div>
+      <div class="card plan featured">
+        <span class="tag">Popular</span>
+        <div class="name">Pond<small>Standard</small></div>
+        <ul><li><b>1</b> vCPU</li><li><b>2 GB</b> RAM</li><li><b>40 GB</b> NVMe</li><li>Dedicated IPv4</li></ul>
+        <a class="btn btn-primary" href="https://wawanode.com">Choose</a>
+      </div>
+      <div class="card plan">
+        <div class="name">Lake<small>Performance</small></div>
+        <ul><li><b>2</b> vCPU</li><li><b>4 GB</b> RAM</li><li><b>80 GB</b> NVMe</li><li>Dedicated IPv4 + IPv6</li></ul>
+        <a class="btn btn-ghost" href="https://wawanode.com">Choose</a>
+      </div>
+      <div class="card plan">
+        <div class="name">Migration<small>Heavy</small></div>
+        <ul><li><b>4</b> vCPU</li><li><b>8 GB</b> RAM</li><li><b>160 GB</b> NVMe</li><li>Dedicated IPv4 + IPv6</li></ul>
+        <a class="btn btn-ghost" href="https://wawanode.com">Choose</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="pay">
+  <div class="wrap">
+    <div class="head">
+      <h2>Pay the way you want</h2>
+      <p>Crypto-friendly by design — no card required to get started.</p>
+    </div>
+    <div class="pay">
+      <span class="chip"><span class="dot" style="background:#2563eb"></span>Visa / Mastercard</span>
+      <span class="chip"><span class="dot" style="background:#26a17b"></span>USDT · TRC-20</span>
+      <span class="chip"><span class="dot" style="background:#1677ff"></span>Alipay</span>
+      <span class="chip"><span class="dot" style="background:#f59e0b"></span>Prepaid balance</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="band">
+    <h2>Ready to deploy?</h2>
+    <p>Spin up your first WawaNode server in minutes.</p>
+    <a class="btn btn-primary" href="https://wawanode.com">Get started at wawanode.com →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">🪿 WawaNode</span>
+    <span>Operated by WawaCloud Inc. · Ontario, Canada · Built for people who like root access.</span>
+    <span><a href="https://wawanode.com">wawanode.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
